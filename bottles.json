@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Android Black Force 17oz Bottle",
+    "description": "A sleek, insulated stainless steel bottle perfect for on-the-go hydration.",
+    "capacity": "17 oz",
+    "material": "Stainless Steel",
+    "price": 23.99,
+    "color": "Black",
+    "tempSuitability": "Both",
+    "image": "https://example.com/images/android-black-force-17oz.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Google Thermal Bottle",
+    "description": "Double-walled thermal design keeps drinks hot or cold for hours.",
+    "capacity": "20 oz",
+    "material": "Stainless Steel",
+    "price": 19.99,
+    "color": "Blue",
+    "tempSuitability": "Both",
+    "image": "https://example.com/images/google-thermal-blue-20oz.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Hydro Flask Standard Mouth",
+    "description": "Durable, leak-proof bottle with TempShield insulation.",
+    "capacity": "21 oz",
+    "material": "18/8 Pro-Grade Stainless Steel",
+    "price": 34.95,
+    "color": "Stainless",
+    "tempSuitability": "Both",
+    "image": "https://example.com/images/hydro-flask-standard-21oz.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Nalgene Wide Mouth",
+    "description": "Lightweight, BPA-free classic for outdoor adventures.",
+    "capacity": "32 oz",
+    "material": "Tritan Plastic",
+    "price": 16.00,
+    "color": "Clear",
+    "tempSuitability": "Cold",
+    "image": "https://example.com/images/nalgene-wide-mouth-32oz.jpg"
+  },
+  {
+    "id": 5,
+    "name": "YETI Rambler",
+    "description": "Rugged, puncture-resistant bottle built for extreme conditions.",
+    "capacity": "26 oz",
+    "material": "18/8 Stainless Steel",
+    "price": 39.99,
+    "color": "Navy",
+    "tempSuitability": "Both",
+    "image": "https://example.com/images/yeti-rambler-navy-26oz.jpg"
+  }
+]
